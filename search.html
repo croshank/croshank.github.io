@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dispersive forward tree search for near-optimal control · Shashank A. Deshpande</title>
+  <meta name="description" content="Planning and control of nonlinear systems leads to nonconvex optimal control problems, where local optimization can settle in a poor local minimum. Our search algorithm, DFT*, provides a non-asymptotic route to globally near-optimal solutions, and lets us build planners and controllers that evade these minima.">
+  <meta name="author" content="Shashank A. Deshpande">
+  <link rel="icon" href="assets/icon.png" type="image/png">
+  <script src="assets/theme.js"></script>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap bar">
+      <a class="mark" href="index.html" aria-label="Home"><img src="assets/acl.png" width="405" height="136" alt="Aerospace Controls Laboratory"></a>
+      <nav aria-label="Main">
+        <a href="index.html#about">About</a>
+        <a href="index.html#research" aria-current="location">Research</a>
+        <a href="index.html#publications">Publications</a>
+        <button type="button" id="theme" hidden aria-label="Toggle light and dark mode" title="Toggle light and dark mode">
+          <svg aria-hidden="true" viewBox="0 0 24 24" class="moon"><path d="M20.8 14.2A9 9 0 0 1 9.8 3.1a9 9 0 1 0 11 11.1Z"/></svg>
+          <svg aria-hidden="true" viewBox="0 0 24 24" class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap project-page" id="main">
+    <article>
+      <a class="back" href="index.html#research">← All research</a>
+      <h1>Dispersive forward tree search for near-optimal control</h1>
+      <p class="lead">Planning and control of nonlinear systems leads to nonconvex optimal control problems, where local optimization can settle in a poor local minimum. Our search algorithm, DFT*, provides a non-asymptotic route to globally near-optimal solutions, and lets us build planners and controllers that evade these minima.</p>
+      <div class="resources">
+        <a href="#sampling">Learned sampling ↓</a>
+        <a href="#papers">Papers ↓</a>
+        <a class="out" href="https://github.com/croshank/DFTSearch">Code on GitHub</a>
+      </div>
+      <figure id="snapshot">
+        <img class="light-only" src="media/tree-5-light.webp" width="1600" height="900" alt="A quadrotor’s search tree fans out between posts and moving spheres. The selected trajectory is highlighted.">
+        <img class="dark-only" src="media/tree-5.webp" width="1600" height="900" alt="A quadrotor’s search tree fans out between posts and moving spheres. The selected trajectory is highlighted.">
+        <figcaption>Collision avoidance among dynamic obstacles.</figcaption>
+      </figure>
+      <section class="explain">
+        <p>The theoretical apparatus surrounding DFT*, which shows that a finite forward tree contains a near-optimal trajectory, is detailed in&nbsp;<a href="#ref-1">[1]</a>. In subsequent work, <span style="white-space:nowrap">DFR-A*&nbsp;<a href="#ref-3">[3]</a></span>, we move most of the computation offline, enabling near-optimal planning and control on low-resource computers. Dispersive search algorithms rely on sampling the local reachable set evenly, and in&nbsp;<a href="#ref-2">[2]</a> we present a learning-based approach to drawing such samples.</p>
+      </section>
+      <figure id="sampling">
+        <img class="light-only" src="media/sampling-light.webp" width="1600" height="900" alt="Dots mark where a simulated quadrotor ends up 0.3 seconds after hover. The learned commands spread over a much larger region than the random ones.">
+        <img class="dark-only" src="media/sampling.webp" width="1600" height="900" alt="Dots mark where a simulated quadrotor ends up 0.3 seconds after hover. The learned commands spread over a much larger region than the random ones.">
+        <figcaption>Local forward sampling with learned commands (blue) and random commands (orange).</figcaption>
+      </figure>
+      <section id="papers" class="explain">
+        <h2>Papers</h2>
+        <div class="citation" id="ref-1" data-n="[1]">
+          <a href="https://arxiv.org/abs/2608.26314">Dispersive Forward Tree Search for Optimal Control: Coverage, Complexity, and Computation</a>
+          <p>Shashank A. Deshpande and Jonathan P. How · arXiv preprint, 2026</p>
+        </div>
+        <div class="citation" id="ref-2" data-n="[2]">
+          <a href="https://openreview.net/forum?id=8xaYRUduNe">Self-Supervised Dispersive Sampling for Quadrotor Motion Planning</a>
+          <p>Shashank A. Deshpande and Jonathan P. How · Conference on Robot Learning, 2026 · Poster</p>
+        </div>
+        <div class="citation" id="ref-3" data-n="[3]">
+          <strong>Dispersive Forward Roadmaps: Approximate Kinodynamic Graphs for Near-Optimal Planning</strong>
+          <p>Shashank A. Deshpande and Jonathan P. How · In preparation</p>
+        </div>
+      </section>
+    </article>
+  </main>
+  <footer class="wrap"><a href="index.html">Shashank A. Deshpande</a><a href="mailto:croshank@mit.edu">Email me</a></footer>
+</body>
+</html>

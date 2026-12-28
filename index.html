@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shashank A. Deshpande · MIT AeroAstro</title>
+  <meta name="description" content="Shashank A. Deshpande, MIT AeroAstro. Motion planning and optimal control for quadrotors and teams of robots.">
+  <meta name="author" content="Shashank A. Deshpande">
+  <link rel="icon" href="assets/icon.png" type="image/png">
+  <script src="assets/theme.js"></script>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap bar">
+      <a class="mark" href="#top" aria-label="Home"><img src="assets/acl.png" width="405" height="136" alt="Aerospace Controls Laboratory"></a>
+      <nav aria-label="Main">
+        <a href="#about" aria-current="location">About</a>
+        <a href="#research">Research</a>
+        <a href="#publications">Publications</a>
+        <button type="button" id="theme" hidden aria-label="Toggle light and dark mode" title="Toggle light and dark mode">
+          <svg aria-hidden="true" viewBox="0 0 24 24" class="moon"><path d="M20.8 14.2A9 9 0 0 1 9.8 3.1a9 9 0 1 0 11 11.1Z"/></svg>
+          <svg aria-hidden="true" viewBox="0 0 24 24" class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap" id="main">
+    <section id="about" aria-labelledby="name">
+      <h1 id="name">Shashank A. Deshpande</h1>
+      <div class="portrait"><img src="assets/shashank.jpg" width="500" height="500" alt="Shashank A. Deshpande"></div>
+      <div class="intro">
+        <p>I am a PhD candidate in the <a href="https://acl.mit.edu/">Aerospace Controls Laboratory</a> at MIT, advised by
+          <a href="https://www.mit.edu/~jhow/">Prof. Jonathan P. How</a>.</p>
+        <p>I am interested in all aspects of autonomous mobile robotics. In my work, I develop high-performance, real-time planning and control algorithms for single robots and multi-robot systems, and deploy them on platforms including quadrotors, fixed-wing aircraft and ground rovers.</p>
+      </div>
+    </section>
+
+    <section id="research" aria-labelledby="projects">
+      <div class="rule"><h2 id="projects">Selected research</h2></div>
+      <div class="projects">
+        <article>
+          <a class="project" href="search.html">
+            <div class="thumbnail">
+              <img class="light-only" src="media/tree-5-light.webp" width="1600" height="900" alt="A quadrotor’s search tree fans out between obstacles. The selected trajectory is highlighted.">
+              <img class="dark-only" src="media/tree-5.webp" width="1600" height="900" alt="A quadrotor’s search tree fans out between obstacles. The selected trajectory is highlighted.">
+            </div>
+            <h3>Dispersive forward tree search</h3>
+          </a>
+          <p>With model predictive control driven by dispersive forward tree search (DFT*), we enable real-time, near-optimal, high-fidelity planning and control.</p>
+          <div class="resources"><a href="search.html">Details</a><a href="search.html#papers">Papers</a><a href="https://github.com/croshank/DFTSearch">Code</a></div>
+        </article>
+        <article>
+          <a class="project" href="coordination.html">
+            <div class="thumbnail">
+              <img class="light-only" src="media/swarm-light.webp" width="1600" height="900" alt="Seven quadrotors weave between obstacles in a hexagonal formation.">
+              <img class="dark-only" src="media/swarm.webp" width="1600" height="900" alt="Seven quadrotors weave between obstacles in a hexagonal formation.">
+            </div>
+            <h3>Dispersive tree agreements</h3>
+          </a>
+          <p>We introduce dispersive tree agreements (DTA), a decentralized, asynchronous negotiation protocol for real-time, near-optimal multi-robot coordination.</p>
+          <div class="resources"><a href="coordination.html">Details</a><a href="https://arxiv.org/abs/2610.31540">Paper</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="publications" aria-labelledby="papers">
+      <div class="rule"><h2 id="papers">Publications and preprints</h2><a class="scholar" href="https://scholar.google.com/citations?user=pLTkFaoAAAAJ&amp;hl=en"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.242 13.769 0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/></svg>Google Scholar</a></div>
+      <h3 class="topic">Mobile robotics</h3>
+      <ol class="papers">
+        <li>
+          <time>2026</time>
+          <div>
+            <h3>Dispersive Forward Roadmaps: Approximate Kinodynamic Graphs for Near-Optimal Planning</h3>
+            <p>Shashank A. Deshpande and Jonathan P. How</p>
+            <p class="venue">In preparation</p>
+          </div>
+          <div class="resources"><a href="search.html">Details</a></div>
+        </li>
+        <li>
+          <time>2026</time>
+          <div>
+            <h3><a href="https://arxiv.org/abs/2610.31540">Dispersive Tree Agreements for Multi-Robot Coordination</a></h3>
+            <p>Shashank A. Deshpande, Blake T. Edwards and Jonathan P. How</p>
+            <p class="venue">arXiv preprint · 2610.31540</p>
+          </div>
+          <div class="resources"><a href="https://arxiv.org/pdf/2610.31540">PDF</a><a href="coordination.html#hardware">Details</a></div>
+        </li>
+        <li>
+          <time>2026</time>
+          <div>
+            <h3><a href="https://arxiv.org/abs/2608.26314">Dispersive Forward Tree Search for Optimal Control: Coverage, Complexity, and Computation</a></h3>
+            <p>Shashank A. Deshpande and Jonathan P. How</p>
+            <p class="venue">arXiv preprint · 2608.26314</p>
+          </div>
+          <div class="resources"><a href="https://arxiv.org/pdf/2608.26314">PDF</a><a href="https://github.com/croshank/DFTSearch">Code</a><a href="search.html#snapshot">Details</a></div>
+        </li>
+        <li>
+          <time>2026</time>
+          <div>
+            <h3><a href="https://openreview.net/forum?id=8xaYRUduNe">Self-Supervised Dispersive Sampling for Quadrotor Motion Planning</a></h3>
+            <p>Shashank A. Deshpande and Jonathan P. How</p>
+            <p class="venue">Conference on Robot Learning (CoRL) · Poster</p>
+          </div>
+          <div class="resources"><a href="https://openreview.net/forum?id=8xaYRUduNe">OpenReview</a><a href="search.html#sampling">Details</a></div>
+        </li>
+      </ol>
+      <h3 class="topic">Other work</h3>
+      <ol class="papers">
+        <li>
+          <time>2026</time>
+          <div>
+            <h3><a href="https://css.paperplaza.net/conferences/conferences/CDC26/program/CDC26_ContentListWeb_3.html#weat7_10">Action Tokenization As a Variance Knob in Policy Gradient Estimation</a></h3>
+            <p>Shashank A. Deshpande and Hamsa Balakrishnan</p>
+            <p class="venue">IEEE Conference on Decision and Control (CDC)</p>
+          </div>
+          <div class="resources"><a href="https://css.paperplaza.net/conferences/conferences/CDC26/program/CDC26_ContentListWeb_3.html#weat7_10">Program</a></div>
+        </li>
+        <li>
+          <time>2026</time>
+          <div>
+            <h3><a href="https://doi.org/10.1109/TCNS.2026.3682171">The Quantum Advantage in Binary Teams and the Coordination Dilemma</a></h3>
+            <p>Shashank Aniruddha Deshpande and Ankur A. Kulkarni</p>
+            <p class="venue">IEEE Transactions on Control of Network Systems</p>
+          </div>
+          <div class="resources"><a href="https://doi.org/10.1109/TCNS.2026.3682171">DOI</a></div>
+        </li>
+        <li>
+          <time>2024</time>
+          <div>
+            <h3><a href="https://doi.org/10.1109/LCSYS.2024.3413597">Characterizing Flow Complexity in Transportation Networks Using Graph Homology</a></h3>
+            <p>Shashank A. Deshpande and Hamsa Balakrishnan</p>
+            <p class="venue">IEEE Control Systems Letters</p>
+          </div>
+          <div class="resources"><a href="https://arxiv.org/pdf/2403.05749">PDF</a><a href="https://doi.org/10.1109/LCSYS.2024.3413597">DOI</a></div>
+        </li>
+        <li>
+          <time>2023</time>
+          <div>
+            <h3><a href="https://doi.org/10.1109/CDC49753.2023.10384066">Beyond Common Randomness: Quantum Resources in Decentralized Control</a></h3>
+            <p>Shashank A. Deshpande and Ankur A. Kulkarni</p>
+            <p class="venue">IEEE Conference on Decision and Control (CDC)</p>
+          </div>
+          <div class="resources"><a href="https://doi.org/10.1109/CDC49753.2023.10384066">DOI</a></div>
+        </li>
+      </ol>
+    </section>
+  </main>
+  <footer class="wrap"><a href="mailto:croshank@mit.edu">croshank@mit.edu</a><a href="#top">Back to top ↑</a></footer>
+</body>
+</html>

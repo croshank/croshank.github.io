@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dispersive tree agreements for multi-robot coordination · Shashank A. Deshpande</title>
+  <meta name="description" content="Real-time planning and control of nonlinear multi-robot teams requires a dynamically aware negotiation among the robots to approach the social optimum. A decentralized implementation must also handle information asymmetry and synchronization under communication delays.">
+  <meta name="author" content="Shashank A. Deshpande">
+  <link rel="icon" href="assets/icon.png" type="image/png">
+  <script src="assets/theme.js"></script>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap bar">
+      <a class="mark" href="index.html" aria-label="Home"><img src="assets/acl.png" width="405" height="136" alt="Aerospace Controls Laboratory"></a>
+      <nav aria-label="Main">
+        <a href="index.html#about">About</a>
+        <a href="index.html#research" aria-current="location">Research</a>
+        <a href="index.html#publications">Publications</a>
+        <button type="button" id="theme" hidden aria-label="Toggle light and dark mode" title="Toggle light and dark mode">
+          <svg aria-hidden="true" viewBox="0 0 24 24" class="moon"><path d="M20.8 14.2A9 9 0 0 1 9.8 3.1a9 9 0 1 0 11 11.1Z"/></svg>
+          <svg aria-hidden="true" viewBox="0 0 24 24" class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap project-page" id="main">
+    <article>
+      <a class="back" href="index.html#research">← All research</a>
+      <h1>Dispersive tree agreements for multi-robot coordination</h1>
+      <p class="lead">Real-time planning and control of nonlinear multi-robot teams requires a dynamically aware negotiation among the robots to approach the social optimum. A decentralized implementation must also handle information asymmetry and synchronization under communication delays.</p>
+      <div class="resources">
+        <a href="#hardware">Hardware experiments ↓</a>
+        <a href="#papers">Paper ↓</a>
+      </div>
+      <figure id="swarm">
+        <img class="light-only" src="media/swarm-light.webp" width="1600" height="900" alt="Seven quadrotors weave between obstacles in a hexagonal formation. Colored trails trace their paths through the gaps.">
+        <img class="dark-only" src="media/swarm.webp" width="1600" height="900" alt="Seven quadrotors weave between obstacles in a hexagonal formation. Colored trails trace their paths through the gaps.">
+        <figcaption>Formation flight among obstacles.</figcaption>
+      </figure>
+      <section class="explain">
+        <p>Our work on dispersive tree agreements&nbsp;<a href="#ref-1">[1]</a> develops WarpWeaver, an asynchronous negotiation protocol that addresses these challenges in real time. WarpWeaver combines the agent-local near-optimality provided by <a href="search.html">dispersive forward tree search</a> with a negotiation scheme driven by linear programming to steer the team toward a near-optimal agreement. We have deployed it on six ground robots planning onboard, and are extending it to teams of quadrotors.</p>
+      </section>
+      <figure id="hardware">
+        <div class="clips">
+          <div><video muted loop playsinline preload="none" poster="media/swap.webp" width="800" height="450" src="media/swap.mp4" aria-label="Six robots exchange places around four pillars."></video><p>Exchanging places</p></div>
+          <div><video muted loop playsinline preload="none" poster="media/door.webp" width="800" height="450" src="media/door.mp4" aria-label="Two groups of three robots pass each other through a doorway."></video><p>Crossing a doorway</p></div>
+          <div><video muted loop playsinline preload="none" poster="media/tether.webp" width="800" height="450" src="media/tether.mp4" aria-label="Robots tethered in pairs exchange places around pillars."></video><p>Tethered pairs</p></div>
+        </div>
+        <figcaption>WarpWeaver on six ground robots, at 2.5× speed.</figcaption>
+      </figure>
+      <section id="papers" class="explain">
+        <h2>Paper</h2>
+        <div class="citation" id="ref-1" data-n="[1]">
+          <a href="https://arxiv.org/abs/2610.31540">Dispersive Tree Agreements for Multi-Robot Coordination</a>
+          <p>Shashank A. Deshpande, Blake T. Edwards and Jonathan P. How · arXiv preprint, 2026</p>
+        </div>
+      </section>
+    </article>
+  </main>
+  <footer class="wrap"><a href="index.html">Shashank A. Deshpande</a><a href="mailto:croshank@mit.edu">Email me</a></footer>
+  <script src="assets/clips.js"></script>
+</body>
+</html>
