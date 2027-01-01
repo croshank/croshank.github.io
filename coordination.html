@@ -8,7 +8,7 @@
   <meta name="author" content="Shashank A. Deshpande">
   <link rel="icon" href="assets/icon.png" type="image/png">
   <script src="assets/theme.js"></script>
-  <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="assets/style.css?v=2">
 </head>
 <body id="top">
   <a class="skip" href="#main">Skip to content</a>
@@ -45,22 +45,28 @@
       <section class="explain">
         <p>Our work on dispersive tree agreements&nbsp;<a href="#ref-1">[1]</a> develops WarpWeaver, an asynchronous negotiation protocol that addresses these challenges in real time. WarpWeaver combines the agent-local near-optimality provided by <a href="search.html">dispersive forward tree search</a> with a negotiation scheme driven by linear programming to steer the team toward a near-optimal agreement. We have deployed it on six ground robots planning onboard, and are extending it to teams of quadrotors.</p>
       </section>
-      <figure id="hardware">
-        <div class="clips">
-          <div><video muted loop playsinline preload="none" poster="media/swap.webp" width="800" height="450" src="media/swap.mp4" aria-label="Six robots exchange places around four pillars."></video><p>Exchanging places</p></div>
-          <div><video muted loop playsinline preload="none" poster="media/door.webp" width="800" height="450" src="media/door.mp4" aria-label="Two groups of three robots pass each other through a doorway."></video><p>Crossing a doorway</p></div>
-          <div><video muted loop playsinline preload="none" poster="media/tether.webp" width="800" height="450" src="media/tether.mp4" aria-label="Robots tethered in pairs exchange places around pillars."></video><p>Tethered pairs</p></div>
-        </div>
-        <figcaption>WarpWeaver on six ground robots, at 2.5× speed.</figcaption>
-      </figure>
-      <figure id="simulation">
-        <div class="clips">
-          <div><video class="light-only" muted loop playsinline preload="none" poster="media/sight-light.webp" width="800" height="450" src="media/sight-light.mp4" aria-label="Seven quadrotors cross a forest. Lines join the pairs that see each other."></video><video class="dark-only" muted loop playsinline preload="none" poster="media/sight.webp" width="800" height="450" src="media/sight.mp4" aria-label="Seven quadrotors cross a forest. Lines join the pairs that see each other."></video><p>Line-of-sight connectivity</p></div>
-          <div><video class="light-only" muted loop playsinline preload="none" poster="media/flock-light.webp" width="800" height="450" src="media/flock-light.mp4" aria-label="Seven quadrotors travel through pillars as one group."></video><video class="dark-only" muted loop playsinline preload="none" poster="media/flock.webp" width="800" height="450" src="media/flock.mp4" aria-label="Seven quadrotors travel through pillars as one group."></video><p>Flocking</p></div>
-          <div><video class="light-only" muted loop playsinline preload="none" poster="media/film-light.webp" width="800" height="450" src="media/film-light.mp4" aria-label="Three quadrotors film a walking person, each from its own side."></video><video class="dark-only" muted loop playsinline preload="none" poster="media/film.webp" width="800" height="450" src="media/film.mp4" aria-label="Three quadrotors film a walking person, each from its own side."></video><p>Cooperative filming</p></div>
-        </div>
-        <figcaption>WarpWeaver on teams of quadrotors in simulation, at 2× speed.</figcaption>
-      </figure>
+      <section id="hardware" class="block">
+        <h2>Hardware experiments</h2>
+        <figure>
+          <div class="clips">
+            <div><video muted loop playsinline preload="none" poster="media/swap.webp" width="800" height="450" src="media/swap.mp4" aria-label="Six robots exchange places around four pillars."></video><p>Exchanging places</p></div>
+            <div><video muted loop playsinline preload="none" poster="media/door.webp" width="800" height="450" src="media/door.mp4" aria-label="Two groups of three robots pass each other through a doorway."></video><p>Crossing a doorway</p></div>
+            <div><video muted loop playsinline preload="none" poster="media/tether.webp" width="800" height="450" src="media/tether.mp4" aria-label="Robots tethered in pairs exchange places around pillars."></video><p>Tethered pairs</p></div>
+          </div>
+          <figcaption>WarpWeaver on six ground robots, at 2.5× speed.</figcaption>
+        </figure>
+      </section>
+      <section id="simulation" class="block">
+        <h2>Simulations</h2>
+        <figure>
+          <div class="clips">
+            <div><video class="light-only" muted loop playsinline preload="none" poster="media/sight-light.webp" width="800" height="450" src="media/sight-light.mp4" aria-label="Seven quadrotors cross a forest. Lines join the pairs that see each other."></video><video class="dark-only" muted loop playsinline preload="none" poster="media/sight.webp" width="800" height="450" src="media/sight.mp4" aria-label="Seven quadrotors cross a forest. Lines join the pairs that see each other."></video><p>Line-of-sight connectivity</p></div>
+            <div><video class="light-only" muted loop playsinline preload="none" poster="media/flock-light.webp" width="800" height="450" src="media/flock-light.mp4" aria-label="Seven quadrotors travel through pillars as one group."></video><video class="dark-only" muted loop playsinline preload="none" poster="media/flock.webp" width="800" height="450" src="media/flock.mp4" aria-label="Seven quadrotors travel through pillars as one group."></video><p>Flocking</p></div>
+            <div><video class="light-only" muted loop playsinline preload="none" poster="media/film-light.webp" width="800" height="450" src="media/film-light.mp4" aria-label="Three quadrotors film a walking person, each from its own side."></video><video class="dark-only" muted loop playsinline preload="none" poster="media/film.webp" width="800" height="450" src="media/film.mp4" aria-label="Three quadrotors film a walking person, each from its own side."></video><p>Cooperative filming</p></div>
+          </div>
+          <figcaption>WarpWeaver on teams of quadrotors in simulation, at 2× speed.</figcaption>
+        </figure>
+      </section>
       <section id="papers" class="explain">
         <h2>Paper</h2>
         <div class="citation" id="ref-1" data-n="[1]">

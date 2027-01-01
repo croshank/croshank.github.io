@@ -8,7 +8,7 @@
   <meta name="author" content="Shashank A. Deshpande">
   <link rel="icon" href="assets/icon.png" type="image/png">
   <script src="assets/theme.js"></script>
-  <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="assets/style.css?v=2">
 </head>
 <body id="top">
   <a class="skip" href="#main">Skip to content</a>
@@ -51,22 +51,20 @@
         <img class="dark-only" src="media/sampling.webp" width="1600" height="900" alt="Dots mark where a simulated quadrotor ends up 0.3 seconds after hover. The learned commands spread over a much larger region than the random ones.">
         <figcaption>Local forward sampling with learned commands (blue) and random commands (orange).</figcaption>
       </figure>
-      <section id="hardware">
+      <section id="hardware" class="block">
         <div class="explain">
           <h2>Hardware experiments</h2>
           <p>A variety of tasks executed on the lab’s hardware using the described planning and control algorithms are shown below.</p>
-          <h3>Inspection</h3>
         </div>
-        <figure class="clips wide">
-          <div><video muted loop playsinline preload="none" poster="media/rovers.webp" data-tall="media/rovers-tall.webp" aria-label="A quadrotor circles two moving rovers, each carrying a column. Left: its map, plan and the points seen so far. Right: the flight."><source src="media/rovers-tall.mp4" type="video/mp4" media="(max-width: 640px)"><source src="media/rovers.mp4" type="video/mp4"></video><p>Two moving rovers</p></div>
-          <div><video muted loop playsinline preload="none" poster="media/columns.webp" data-tall="media/columns-tall.webp" aria-label="A quadrotor inspects four columns, which turn from red to green as they are seen. Left: its map and camera view. Right: the flight."><source src="media/columns-tall.mp4" type="video/mp4" media="(max-width: 640px)"><source src="media/columns.mp4" type="video/mp4"></video><p>Four standing columns</p></div>
+        <h3>Inspection</h3>
+        <figure class="clips maps">
+          <div><video muted loop playsinline preload="none" poster="media/rovers.webp?v=2" data-tall="media/rovers-tall.webp?v=2" aria-label="A quadrotor circles two moving rovers, each carrying a column. Left: its map, plan and the points seen so far. Right: the flight."><source src="media/rovers-tall.mp4?v=2" type="video/mp4" media="(max-width: 640px)"><source src="media/rovers.mp4?v=2" type="video/mp4"></video><p>Two moving rovers</p></div>
+          <div><video muted loop playsinline preload="none" poster="media/columns.webp?v=2" data-tall="media/columns-tall.webp?v=2" aria-label="A quadrotor inspects four columns, which turn from red to green as they are seen. Left: its map and camera view. Right: the flight."><source src="media/columns-tall.mp4?v=2" type="video/mp4" media="(max-width: 640px)"><source src="media/columns.mp4?v=2" type="video/mp4"></video><p>Four standing columns</p></div>
         </figure>
-        <div class="explain">
-          <h3>Flying around moving obstacles</h3>
-        </div>
+        <h3>Flying around moving obstacles</h3>
         <figure class="clips pair">
-          <div><video muted loop playsinline preload="none" poster="media/v1.webp" width="1120" height="630" src="media/v1.mp4" aria-label="A quadrotor swings around two moving columns that cross its path."></video><p>Quadrotor flying at up to 2 m/s</p></div>
-          <div><video muted loop playsinline preload="none" poster="media/v2.webp" width="1120" height="630" src="media/v2.mp4" aria-label="A quadrotor speeds around a moving column that stands in its path."></video><p>Quadrotor flying at up to 4 m/s</p></div>
+          <div><video muted loop playsinline preload="none" poster="media/v1.webp?v=2" width="1120" height="630" src="media/v1.mp4?v=2" aria-label="A quadrotor swings around two moving columns that cross its path."></video><p>Quadrotor flying at up to 2 m/s</p></div>
+          <div><video muted loop playsinline preload="none" poster="media/v2.webp?v=2" width="1120" height="630" src="media/v2.mp4?v=2" aria-label="A quadrotor speeds around a moving column that stands in its path."></video><p>Quadrotor flying at up to 4 m/s</p></div>
         </figure>
       </section>
       <section id="papers" class="explain">

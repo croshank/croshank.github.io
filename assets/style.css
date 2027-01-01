@@ -212,10 +212,12 @@ footer a { color: inherit; }
 .project-page .lead { font-size: 22px; line-height: 1.45; max-width: 760px; text-wrap: pretty; }
 .project-page .resources { margin: 20px 0 34px; font-size: 17px; gap: 10px 26px; }
 .back { display: inline-block; font-size: 16px; font-weight: 540; }
-.explain { margin: 48px auto 0; max-width: 720px; font-size: 19px; }
+.explain { margin: 44px 0 0; font-size: 19px; }
+.explain > p { max-width: 760px; }
 .explain p + p { margin-top: 16px; }
 .project-page figure { margin: 32px auto 0; }
-.project-page .citation, #papers.explain { border-top: 1px solid var(--line); padding-top: 26px; margin-top: 48px; }
+.project-page .citation, #papers.explain, .block { border-top: 1px solid var(--line); padding-top: 30px; margin-top: 52px; }
+#papers .citation { max-width: 760px; }
 #papers .citation { position: relative; border: none; margin: 20px 0 0; padding: 0 0 0 36px; scroll-margin-top: 110px; }
 #papers .citation::before { content: attr(data-n); position: absolute; left: 0; top: 0; font-size: 20px; line-height: 1.3; color: var(--quiet); font-variant-numeric: tabular-nums; }
 .citation p { color: var(--quiet); font-size: 17px; margin-top: 6px; }
@@ -238,12 +240,24 @@ figcaption strong { color: var(--body); font-weight: 600; }
 .clips { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
 .clips video { cursor: pointer; aspect-ratio: 16/9; object-fit: cover; }
 .clips p { margin-top: 8px; font-size: 16.5px; font-weight: 550; line-height: 1.4; }
-.clips.wide { grid-template-columns: 1fr; gap: 22px; }
-.clips.wide video { aspect-ratio: 32/9; }
-.clips.pair { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-.explain h3 { margin: 34px 0 8px; }
-#hardware figure { margin-top: 18px; }
+/* A map beside its footage is one video, so the two stay in step. The mask cuts it into two tiles on the same grid. */
+.clips.maps { grid-template-columns: 1fr; gap: 26px; }
+.clips.maps video {
+  aspect-ratio: 1856/514; border-radius: 0; background: none;
+  --tiles: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1856 514'%3E%3Crect width='914' height='514' rx='18'/%3E%3Crect x='942' width='914' height='514' rx='18'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat;
+  -webkit-mask: var(--tiles); mask: var(--tiles);
+}
+.clips.maps video:focus-visible { outline-offset: -3px; }
+.clips.pair { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 1.509%; }
+.block .explain { margin-top: 0; }
+.block h3 { margin-top: 34px; }
+.block figure { margin-top: 14px; }
+.block h2 + figure { margin-top: 20px; }
+.block figure + h3 { margin-top: 44px; }
 @media (max-width: 640px) {
   .clips, .clips.pair { grid-template-columns: 1fr; gap: 20px; }
-  .clips.wide video { aspect-ratio: 8/9; }
+  .clips.maps video {
+    aspect-ratio: 960/1116;
+    --tiles: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 960 1116'%3E%3Crect width='960' height='540' rx='25'/%3E%3Crect y='576' width='960' height='540' rx='25'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat;
+  }
 }
