@@ -241,7 +241,8 @@ figcaption strong { color: var(--body); font-weight: 600; }
 .clips.wide { grid-template-columns: 1fr; gap: 22px; }
 .clips.wide video { aspect-ratio: 32/9; }
 .clips.pair { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-.clips + .clips { margin-top: 22px; }
+.explain h3 { margin: 34px 0 8px; }
+#hardware figure { margin-top: 18px; }
 @media (max-width: 640px) {
   .clips, .clips.pair { grid-template-columns: 1fr; gap: 20px; }
   .clips.wide video { aspect-ratio: 8/9; }
