@@ -238,4 +238,11 @@ figcaption strong { color: var(--body); font-weight: 600; }
 .clips { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
 .clips video { cursor: pointer; aspect-ratio: 16/9; object-fit: cover; }
 .clips p { margin-top: 8px; font-size: 16.5px; font-weight: 550; line-height: 1.4; }
-@media (max-width: 640px) { .clips { grid-template-columns: 1fr; gap: 20px; } }
+.clips.wide { grid-template-columns: 1fr; gap: 22px; }
+.clips.wide video { aspect-ratio: 32/9; }
+.clips.pair { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.clips + .clips { margin-top: 22px; }
+@media (max-width: 640px) {
+  .clips, .clips.pair { grid-template-columns: 1fr; gap: 20px; }
+  .clips.wide video { aspect-ratio: 8/9; }
+}

@@ -33,6 +33,7 @@
       <h1>Dispersive forward tree search for near-optimal control</h1>
       <p class="lead">Planning and control of nonlinear systems leads to nonconvex optimal control problems, where local optimization can settle in a poor local minimum. Our search algorithm, DFT*, provides a non-asymptotic route to globally near-optimal solutions, and lets us build planners and controllers that evade these minima.</p>
       <div class="resources">
+        <a href="#hardware">Hardware experiments ↓</a>
         <a href="#sampling">Learned sampling ↓</a>
         <a href="#papers">Papers ↓</a>
         <a class="out" href="https://github.com/croshank/DFTSearch">Code on GitHub</a>
@@ -45,6 +46,17 @@
       <section class="explain">
         <p>The theoretical apparatus surrounding DFT*, which shows that a finite forward tree contains a near-optimal trajectory, is detailed in&nbsp;<a href="#ref-1">[1]</a>. In subsequent work, <span style="white-space:nowrap">DFR-A*&nbsp;<a href="#ref-3">[3]</a></span>, we move most of the computation offline, enabling near-optimal planning and control on low-resource computers. Dispersive search algorithms rely on sampling the local reachable set evenly, and in&nbsp;<a href="#ref-2">[2]</a> we present a learning-based approach to drawing such samples.</p>
       </section>
+      <figure id="hardware">
+        <div class="clips wide">
+          <div><video muted loop playsinline preload="none" poster="media/rovers.webp" data-tall="media/rovers-tall.webp" aria-label="A quadrotor circles two moving rovers, each carrying a column. Left: its map, plan and the points seen so far. Right: the flight."><source src="media/rovers-tall.mp4" type="video/mp4" media="(max-width: 640px)"><source src="media/rovers.mp4" type="video/mp4"></video><p>Inspecting moving rovers</p></div>
+          <div><video muted loop playsinline preload="none" poster="media/columns.webp" data-tall="media/columns-tall.webp" aria-label="A quadrotor inspects four columns, which turn from red to green as they are seen. Left: its map and camera view. Right: the flight."><source src="media/columns-tall.mp4" type="video/mp4" media="(max-width: 640px)"><source src="media/columns.mp4" type="video/mp4"></video><p>Inspecting four columns</p></div>
+        </div>
+        <div class="clips pair">
+          <div><video muted loop playsinline preload="none" poster="media/v1.webp" width="1120" height="630" src="media/v1.mp4" aria-label="A quadrotor swings around two moving columns that cross its path."></video><p>Moving obstacles, up to 2 m/s</p></div>
+          <div><video muted loop playsinline preload="none" poster="media/v2.webp" width="1120" height="630" src="media/v2.mp4" aria-label="A quadrotor speeds around a moving column that stands in its path."></video><p>Moving obstacles, up to 4 m/s</p></div>
+        </div>
+        <figcaption>Quadrotor flights in our lab. The column inspection plays at 2× speed.</figcaption>
+      </figure>
       <figure id="sampling">
         <img class="light-only" src="media/sampling-light.webp" width="1600" height="900" alt="Dots mark where a simulated quadrotor ends up 0.3 seconds after hover. The learned commands spread over a much larger region than the random ones.">
         <img class="dark-only" src="media/sampling.webp" width="1600" height="900" alt="Dots mark where a simulated quadrotor ends up 0.3 seconds after hover. The learned commands spread over a much larger region than the random ones.">
@@ -68,5 +80,6 @@
     </article>
   </main>
   <footer class="wrap"><a href="index.html">Shashank A. Deshpande</a><a href="mailto:croshank@mit.edu">Email me</a></footer>
+  <script src="assets/clips.js"></script>
 </body>
 </html>
